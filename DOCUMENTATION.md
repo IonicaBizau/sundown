@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Calculate sunset and sunrise times for given date and coordinates.
 
 #### Params
-
 - **Date** `d`: The date you want to find the sun data for.
 - **Number** `lat`: The latitude.
 - **Number** `lon`: The longitude.
